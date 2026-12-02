@@ -156,6 +156,29 @@
       object-fit: contain;
     }
 
+.facebook-btn-independiente {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(5, 8, 10, 0.90);
+      border: 1px solid var(--primary-color);
+      padding: 8px 16px;
+      border-radius: 8px;
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 0.85rem;
+      box-shadow: 0 0 15px rgba(0, 255, 65, 0.1);
+      transition: all 0.3s ease;
+    }
+
+.facebook-logo {
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
     /* SECCIÓN DEL MAPA A ANCHO COMPLETO ÓPTIMO */
     .panel-mapa-unico {
       width: 100%;
@@ -273,8 +296,7 @@
           <a href="https://senapred.cl/" target="_blank">SENAPRED</a>
           <a href="https://www.cruzroja.cl/inicio/" target="_blank">Cruz Roja</a>
           <a href="https://www.ce3ser.cl/" target="_blank">S.E.R. Chile</a>
-          <a href="https://rnvv.sernageomin.cl/" target="_blank">SERNAGEOMIN</a>
-          <a href="https://www.povi.cl/4589.html" target="_blank">Volcán Villarrica</a>
+          <a href="https://www.sernageomin.cl/rnvv/" target="_blank">SERNAGEOMIN</a>
           <a href="https://dehtsegprivip-ux.github.io/ca6dhj" target="_blank">CA6DHJ</a>
         </div>
       </li>
@@ -290,23 +312,22 @@
     <p>Haga Clic en marcadores azules en el mapa.</p>
   </section>
 
-  <!-- BOTONES DE GRUPO Y CANAL DE WHATSAPP -->
+  <!-- BOTONES DE GRUPO, CANAL DE WHATSAPP Y RR.SS. -->
 <div class="whatsapp-container-externo">
 
-  <a href="https://chat.whatsapp.com/Cf0QpVxOzdTDUNggHapdyU"
-     target="_blank"
-     class="whatsapp-btn-independiente"
-     title="Unirse al grupo de WhatsApp">
+  <a href="https://chat.whatsapp.com/Cf0QpVxOzdTDUNggHapdyU" target="_blank" class="whatsapp-btn-independiente" title="Unirse al grupo de WhatsApp">
     <span>Unirse al Grupo WhatsApp</span>
     <img src="WhatsApp-logo.png" alt="Logo WhatsApp" class="whatsapp-logo">
   </a>
 
-  <a href="https://whatsapp.com/channel/0029VbDTB3uJuyABWn0EpP03"
-     target="_blank"
-     class="whatsapp-btn-independiente"
-     title="Seguir el Canal de WhatsApp">
+  <a href="https://whatsapp.com/channel/0029VbDTB3uJuyABWn0EpP03" target="_blank" class="whatsapp-btn-independiente" title="Seguir el Canal de WhatsApp">
     <span>Seguir Canal WhatsApp</span>
     <img src="WhatsApp-logo.png" alt="Logo WhatsApp" class="whatsapp-logo">
+  </a>
+
+  <a href="https://web.facebook.com/RedCiudadanaEFC" target="_blank" rel="noopener noreferrer" class="whatsapp-btn-independiente" title="Sigue la Pagina de Facebook">
+    <span>Pagina de Facebook</span>
+    <img src="Facebook Logo.png" alt="Logo Facebook" class="facebook-logo">
   </a>
 
 </div>
@@ -318,7 +339,7 @@
   </section>
 </main>
 
-  <!-- Contador de Visitas -->
+<!-- Contador de Visitas -->
 <div class="contador-visitas-container">
   <div class="contador-visitas">
     <span>👁️ Visitas Totales:</span>
@@ -384,7 +405,7 @@
   }
   cargarIntegrantes();
 
-// ==========================================
+  // ==========================================
   // LÓGICA DEL CONTADOR DE VISITAS EN FIREBASE
   // ==========================================
   async function gestionarContadorVisitas() {
@@ -407,7 +428,7 @@
       document.getElementById("contador-visitas-num").innerText = "N/D";
     }
   }
-  gestionarContadorVisitas();  
+  gestionarContadorVisitas();
 </script>  
 
 <script>
